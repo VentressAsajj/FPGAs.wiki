@@ -15,5 +15,4 @@ apio boards --list<p>
 apio init --board icezum<p>
 ```
 
-## Crear proyecto
-Vamos a crear un ejemplo simple de leds, #nomoresemaphore<p>
+

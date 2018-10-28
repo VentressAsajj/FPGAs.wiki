@@ -18,3 +18,7 @@ con el comando anterior se crear un fichero **`apio.ini`** con la configuración
 
 ## Usando Apio con Atom
 Siguiendo la [guía](https://github.com/FPGAwars/apio-ide)  <p>
+
+## Iverilog
+Instalación:
+**`git clone git://github.com/steveicarus/iverilog.git`**

@@ -16,3 +16,5 @@ con el comando anterior se crear un fichero **`apio.ini`** con la configuración
 **`[env]`**<p>
 **`board = icezum`**<p>
 
+## Usando Apio con Atom
+Siguiendo la [guía](https://github.com/FPGAwars/apio-ide)  <p>
